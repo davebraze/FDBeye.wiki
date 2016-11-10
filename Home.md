@@ -6,8 +6,7 @@ data. I'm slowly migrating stuff from my junkpile of project specific
 code into this package. FDBeye is about post-acquisition data
 processing. What's here now is focussed on my own workflows involving
 data from SRR Eyelink systems, although some stuff may be more
-generally useful. Functionality is a bit thin at present. Pitch in and
-help if you like (see [Contributing](https://github.com/davebraze/FDBeye#contributing)).
+generally useful. 
 
 Before you try FDBeye, you might want to look at what else is
 available. What follows is a list of mostly free and open source eye tracking tools.
