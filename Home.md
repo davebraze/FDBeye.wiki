@@ -137,8 +137,7 @@ request.
     designed to record EM with commercially available cameras. Not
     clear that included analysis tools have more general utility.
   * ***ocupy***: on github <https://github.com/nwilming/ocupy>. Python
-    codebase. "tools for analyzing eye-tracking data". last update in
-    2015. Also see **pyedfread**.
+    codebase. "tools for analyzing eye-tracking data". last update in 2015. Also see **pyedfread**.
   * ***pyarbus***: on github
     <https://github.com/ivanov/pyarbus>. Python codebase. Major
     functionality seems to be for extracting sample and message info
