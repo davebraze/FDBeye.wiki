@@ -5,7 +5,7 @@ of the stuff I've linked to lacks an explicit Open Source
 License). I'm sure the list is incomplete. If you know of something
 that seems like it ought to be included, feel free to add it.
 
-### *R* packages ###
+## *R* packages ##
 
   * ***bdots*** provides techniques for analyzing eyetracking data, as
     well as other types of highly correlated data that consist of many
@@ -91,7 +91,7 @@ that seems like it ought to be included, feel free to add it.
     <https://cran.r-project.org/web/packages/VWPre/index.html>, and
     also on github <https://github.com/cran/VWPre>.
 
-### *Python* packages ###
+## *Python* packages ##
 
   * ***cili***: on github <https://github.com/beOn/cili>. Reduce
     overhead in working with SRR Eyelink data. Extracts events from
@@ -150,7 +150,7 @@ that seems like it ought to be included, feel free to add it.
     <https://github.com/m-macaskill/Samara>. Python codebase. Saccade
     analysis, SMI iView trackers. Last update in 2013.
 
-### *Matlab* toolkits ###
+## *Matlab* toolkits ##
 
   * ***calib_adjust_code*** web page at
     <http://langcog.stanford.edu/materials/calib.html>. Method for
@@ -216,7 +216,7 @@ that seems like it ought to be included, feel free to add it.
     written up in *Behav Res*
     <http://link.springer.com/article/10.3758/s13428-015-0616-x>.
 
-### Other languages ###
+## Other languages ##
 
   * ***CARPE***: on google code
     <https://code.google.com/archive/p/dynamic-images-and-eye-movements/>. visualization
@@ -262,5 +262,3 @@ that seems like it ought to be included, feel free to add it.
     list. It can be downloaded from the SRR support forum at
     <https://www.sr-support.com/showthread.php?1289-Reading-Measures-from-Data-Viewer&highlight=Reading+Measures>.
     Access requires login via free account.
-
-
