@@ -19,9 +19,7 @@ post-acquisition summarization and analysis, and where the source code
 can be freely downloaded (i.e., you don't have to ask for it, but some
 of the stuff I've linked to lacks an explicit Open Source
 License). I'm sure the list is incomplete. If you know of something
-that seems like it ought to be included, let me know. Better yet, fork
-this repository, make the changes yourself, and send me a pull
-request.
+that seems like it ought to be included, feel free to add it to the list.
 
 ### *R* packages ###
 
