@@ -9,7 +9,8 @@ data from SRR Eyelink systems, although some stuff may be more
 generally useful. 
 
 Before you try FDBeye, you might want to look at what else is
-available. What follows is a list of mostly free and open source eye tracking tools.
+available. What follows is a list of eye tracking tools, mostly 
+researcher contributed, mostly free and open source.
 
 Researcher Contributed Eye Tracking Tools
 ------------------------
