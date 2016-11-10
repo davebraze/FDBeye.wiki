@@ -9,5 +9,5 @@ data from SRR Eyelink systems, although some stuff may be more
 generally useful. 
 
 Before you try FDBeye, you might want to look at what else is
-available. This wiki includes a list of eye tracking tools for post-acquisition processing 
+available. This wiki includes a [list of eye tracking tools](https://github.com/davebraze/FDBeye/wiki/Researcher-Contributed-Eye-Tracking-Tools) for post-acquisition processing 
 and analysis, mostly researcher contributed, mostly free and open source.
