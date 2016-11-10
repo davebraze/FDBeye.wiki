@@ -1,6 +1,3 @@
-Researcher Contributed Eye Tracking Tools
-------------------------
-
 I've kept this list short, including only tools whose focus is
 post-acquisition summarization and analysis, and where the source code
 can be freely downloaded (i.e., you don't have to ask for it, but some
