@@ -1,8 +1,8 @@
 I've kept this list short, including only tools whose focus is
 post-acquisition summarization and analysis, and where the source code
-can be freely downloaded (i.e., you don't have to ask for it, but some
+can be freely downloaded (i.e., you don't have to ask for it), but some
 of the stuff I've linked to lacks an explicit Open Source
-License). I'm sure the list is incomplete. If you know of something
+License. I'm sure the list is incomplete. If you know of something
 that seems like it ought to be included, feel free to add it.
 
 ## *R* packages ##
