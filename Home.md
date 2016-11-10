@@ -11,7 +11,7 @@ generally useful.
 Before you try FDBeye, you might want to look at what else is
 available. What follows is a list of mostly free and open source eye tracking tools.
 
-Other Eye Tracking Tools
+Researcher Contributed Eye Tracking Tools
 ------------------------
 
 I've kept this list short, including only tools whose focus is
@@ -66,6 +66,9 @@ request.
   * ***eyeTrackR***: on github at
     <https://github.com/hjgodwin/eyeTrackR>. Focussed on SRR systems,
     and particularly reports output by DataViewer. Last updated in 2012.
+  * ***FDBeye***: on github at <https://github.com/davebraze/FDBeye>. FDBeye is a collection 
+    of tools to ease working with eyetracker data. It is about post-acquisition data
+    processing. It is focused on workflows involving data from SRR Eyelink systems.
   * ***fix_align.R***: automatically adjusts y coordinate of fixations
     in multi-line reading paradigm so that each falls on a specific
     line of text. As written, code is specific to SRR systems
