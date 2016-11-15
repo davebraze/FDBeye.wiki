@@ -7,7 +7,7 @@ that seems like it ought to be included, feel free to add it.
 
 ## *R* packages ##
 
-  * ***bdots:*** provides techniques for analyzing eyetracking data, as
+  * ***bdots***: provides techniques for analyzing eyetracking data, as
     well as other types of highly correlated data that consist of many
     consecutive tests. We explain how to set the data up in a fashion
     for the package to use, how to analyze the data using the built in
