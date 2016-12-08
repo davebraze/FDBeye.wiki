@@ -70,7 +70,7 @@ that seems like it ought to be included, feel free to add it.
     <https://github.com/RyanHope/gazetools>.
   * ***itrackR***: Read and analyze data from SRR eyelink systems. On
     github <https://github.com/jashubbard/itrackR>.
-  * ***lookr*** provides a set of tools for analyzing
+  * ***lookr***: provides a set of tools for analyzing
     looking-while-listening eye-tracking experiments performed by the
     Learning to Talk project. Development is ongoing. On github at
     <https://github.com/tjmahr/lookr>.
@@ -152,7 +152,7 @@ that seems like it ought to be included, feel free to add it.
 
 ## *Matlab* toolkits ##
 
-  * ***calib_adjust_code*** web page at
+  * ***calib_adjust_code***: web page at
     <http://langcog.stanford.edu/materials/calib.html>. Method for
     offline calibration adjustment of Tobii eyetrackers, specifically
     geared toward work with infants. Additional description in the
@@ -253,7 +253,7 @@ that seems like it ought to be included, feel free to add it.
     site is here:
     <https://www.cs.uoregon.edu/research/cm-hci/VizFix/>. Last update
     in 2010.
-  * ***Get Reading Measures (GRM)*** is a tool from a commercial
+  * ***Get Reading Measures (GRM)***: is a tool from a commercial
     vendor, SR Research. It's purpose is to extract conventional
     regional summary measures from studies of gaze behavior while
     reading. It is designed to work with Fixation Reports output by
