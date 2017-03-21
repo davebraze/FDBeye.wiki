@@ -36,6 +36,9 @@ that seems like it ought to be included, feel free to add it.
     data.frames. Available on github
     <https://github.com/dahtah/eyelinker>. Not clearly open source; no
     license statement at all.
+  * ***eyeread***: R library for reading binary data files from eyetracking 
+       systems. Only works with EyeLink 1000 and 64-bit linux machines. Available on github
+       <https://github.com/dalejbarr/eyeread>. 
   * ***eyetracking***: Compute pixel-to-pixel and eye-to-screen
     distances. On CRAN.
     <https://cran.r-project.org/web/packages/eyetracking/>.
