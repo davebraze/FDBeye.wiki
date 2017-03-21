@@ -1,4 +1,4 @@
-# FDBeye 
+## FDBeye 
 
 [FDBeye](https://github.com/davebraze/FDBeye) is a collection of tools to ease working with eyetracker
 data. I'm slowly migrating stuff from my junkpile of project specific
