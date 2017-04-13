@@ -256,7 +256,7 @@ that seems like it ought to be included, feel free to add it.
     site is here:
     <https://www.cs.uoregon.edu/research/cm-hci/VizFix/>. Last update
     in 2010.
-  * * **Get Reading Measures (GRM)** *: is a tool from a commercial
+  * _**Get Reading Measures (GRM)**_: is a tool from a commercial
     vendor, SR Research. It's purpose is to extract conventional
     regional summary measures from studies of gaze behavior while
     reading. It is designed to work with Fixation Reports output by
