@@ -48,6 +48,9 @@ that seems like it ought to be included, feel free to add it.
     has its own web site here: <http://www.eyetracking-r.com/>. The
     source is available on github
     <https://github.com/jwdink/eyetrackingR>.
+  * ***eyetracking-dashboard-demo***: Shiny based dashboard for ET data. 
+    Source on github: <https://github.com/tjmahr/eyetracking-dashboard-demo>. 
+    Live demo on shinyapps.io: <https://tristan.shinyapps.io/eyetracking_dashboard_demo/>
   * ***eyeTrackR***: on github at
     <https://github.com/hjgodwin/eyeTrackR>. Focussed on SRR systems,
     and particularly reports output by DataViewer. Last updated in 2012.
@@ -73,6 +76,8 @@ that seems like it ought to be included, feel free to add it.
     <https://github.com/RyanHope/gazetools>.
   * ***itrackR***: Read and analyze data from SRR eyelink systems. On
     github <https://github.com/jashubbard/itrackR>.
+  * ***littlelisteners***: Functions for working with ET data; seems mostly geared toward "visual world" style 
+    experiments. Source on github at: <https://github.com/tjmahr/littlelisteners>.
   * ***lookr***: provides a set of tools for analyzing
     looking-while-listening eye-tracking experiments performed by the
     Learning to Talk project. Development is ongoing. On github at
