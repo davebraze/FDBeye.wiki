@@ -77,6 +77,9 @@ that seems like it ought to be included, feel free to add it.
     looking-while-listening eye-tracking experiments performed by the
     Learning to Talk project. Development is ongoing. On github at
     <https://github.com/tjmahr/lookr>.
+  * ***pupilParse***: Helper functions for processing pupillometry data: "the present package is currently of alpha 
+    quality - use at your own risk." Source on github: <https://github.com/thohag/pupilParse>.
+  * ***pupilPLot***: Uses shiny to plot pupil data. Source on github at: <https://github.com/thohag/pupilPlot>. 
   * ***readSMI***: Function to read SMI eye-tracker files into R data.table. Must first 
     manually "convert your iViewX data files (idf) to plain text with 
     the IDF Converter before using this package." Source on github at <https://github.com/thohag/readSMI>.
