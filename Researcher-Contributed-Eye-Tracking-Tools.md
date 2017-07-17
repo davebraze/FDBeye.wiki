@@ -79,7 +79,7 @@ that seems like it ought to be included, feel free to add it.
     <https://github.com/tjmahr/lookr>.
   * ***readSMI***: Function to read SMI eye-tracker files into R data.table. Must first 
     manually "convert your iViewX data files (idf) to plain text with 
-    the IDF Converter before using this package."
+    the IDF Converter before using this package." Source on github at <https://github.com/thohag/readSMI>.
   * ***saccades***: Functions for fixation/saccade detection. On CRAN
     <https://cran.r-project.org/web/packages/saccades/>. Source on
     github <https://github.com/tmalsburg/saccades>.
