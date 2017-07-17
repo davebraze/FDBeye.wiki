@@ -77,6 +77,9 @@ that seems like it ought to be included, feel free to add it.
     looking-while-listening eye-tracking experiments performed by the
     Learning to Talk project. Development is ongoing. On github at
     <https://github.com/tjmahr/lookr>.
+  * ***readSMI***: Function to read SMI eye-tracker files into R data.table. Must first 
+    manually "convert your iViewX data files (idf) to plain text with 
+    the IDF Converter before using this package."
   * ***saccades***: Functions for fixation/saccade detection. On CRAN
     <https://cran.r-project.org/web/packages/saccades/>. Source on
     github <https://github.com/tmalsburg/saccades>.
