@@ -50,7 +50,7 @@ that seems like it ought to be included, feel free to add it.
     <https://github.com/jwdink/eyetrackingR>.
   * ***eyetracking-dashboard-demo***: Shiny based dashboard for ET data. 
     Source on github: <https://github.com/tjmahr/eyetracking-dashboard-demo>. 
-    Live demo on shinyapps.io: <https://tristan.shinyapps.io/eyetracking_dashboard_demo/>
+    Live demo on shinyapps.io: <https://tristan.shinyapps.io/eyetracking_dashboard_demo/>. 
   * ***eyeTrackR***: on github at
     <https://github.com/hjgodwin/eyeTrackR>. Focussed on SRR systems,
     and particularly reports output by DataViewer. Last updated in 2012.
@@ -84,7 +84,7 @@ that seems like it ought to be included, feel free to add it.
     <https://github.com/tjmahr/lookr>.
   * ***pupilParse***: Helper functions for processing pupillometry data: "the present package is currently of alpha 
     quality - use at your own risk." Source on github: <https://github.com/thohag/pupilParse>.
-  * ***pupilPLot***: Uses shiny to plot pupil data. Source on github at: <https://github.com/thohag/pupilPlot>. 
+  * ***pupilPlot***: Uses shiny to plot pupil data. Source on github at: <https://github.com/thohag/pupilPlot>. 
   * ***readSMI***: Function to read SMI eye-tracker files into R data.table. Must first 
     manually "convert your iViewX data files (idf) to plain text with 
     the IDF Converter before using this package." Source on github at <https://github.com/thohag/readSMI>.
