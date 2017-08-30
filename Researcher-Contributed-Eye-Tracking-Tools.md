@@ -76,12 +76,14 @@ that seems like it ought to be included, feel free to add it.
     <https://github.com/RyanHope/gazetools>.
   * ***itrackR***: Read and analyze data from SRR eyelink systems. On
     github <https://github.com/jashubbard/itrackR>.
-  * ***littlelisteners***: Functions for working with ET data; seems mostly geared toward "visual world" style 
-    experiments. Source on github at: <https://github.com/tjmahr/littlelisteners>.
   * ***lookr***: provides a set of tools for analyzing
     looking-while-listening eye-tracking experiments performed by the
-    Learning to Talk project. Development is ongoing. On github at
+    Learning to Talk project. On github at
     <https://github.com/tjmahr/lookr>.
+  * ***littlelisteners***: Functions for working with visual-world and 
+     looking-while-listening data. Sequel to lookr. Follows tidyverse 
+     R-programming and tries to be lab- and device-agnostic. 
+     Source on github at: <https://github.com/tjmahr/littlelisteners>.
   * ***pupilParse***: Helper functions for processing pupillometry data: "the present package is currently of alpha 
     quality - use at your own risk." Source on github: <https://github.com/thohag/pupilParse>.
   * ***pupilPlot***: Uses shiny to plot pupil data. Source on github at: <https://github.com/thohag/pupilPlot>. 
