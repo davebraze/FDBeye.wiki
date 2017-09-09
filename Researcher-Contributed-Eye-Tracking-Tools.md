@@ -257,10 +257,13 @@ that seems like it ought to be included, feel free to add it.
     systems. Available from Staub lab at UMass
     <https://blogs.umass.edu/eyelab/software/>. C++ codebase, some
     Python. Seems current.
-  * ***OGAMA***: on codeplex <http://www.ogama.net/>. Data collection,
-    fixation detection, scanpath analysis, and heatmaps. Supports
-    Tobii and Alea Tech ET systems only. Also does mouse tracking. C#
-    codebase. Seems current.
+  * ***OGAMA***: on github <https://github.com/avosskuehler/ogama>. 
+    Data collection, fixation detection, scanpath analysis, statistics,
+    saliency and heatmaps. Supports
+    Tobii, Alea Tech ET, TheEyeTribe, SmartEye, Mirametrix, EyeTechVT2, 
+    gazepoint gp3, Haytham and ITU Gazetracker devices. 
+    Also does mouse tracking. C# codebase. 
+    Stopped development in 2016.
   * ***VizFix***: A "tool for visualizing gaze fixations and other
     data from eye tracking experiments." Seems to be focussed on data
     from LC Tech devices. Objective-C codebase requires Mac OS X 10.5
