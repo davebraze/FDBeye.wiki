@@ -34,7 +34,7 @@ that seems like it ought to be included, feel free to add it. (You'll need a git
     <http://pec.sagepub.com/content/early/2015/08/14/0301006615594944.full>.
   * ***eyelinker***: Tool for converting SRR *ASC files to
     data.frames. Available on github
-    <https://github.com/dahtah/eyelinker>. Not clearly open source; no
+    <https://github.com/dahtah/eyelinker> and on CRAN. 
     license statement at all.
   * ***eyeread***: R library for reading binary data files from eyetracking 
        systems. Only works with EyeLink 1000 and 64-bit linux machines. Available on github
