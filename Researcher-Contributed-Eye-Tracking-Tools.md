@@ -74,8 +74,7 @@ that seems like it ought to be included, feel free to add it; you can also make 
     data (into blinks, fixations, etc.). Centered on SMI trackers, but
     includes some generally useful stuff. Available on github
     <https://github.com/RyanHope/gazetools>.
-  * ***itrackR***: Read and analyze data from SRR eyelink systems. On
-    github <https://github.com/jashubbard/itrackR>.
+  * ***itrackR***: Companion to edfR to facilitate merging SRR eyelink data (fixations, saccades, pupillometry) with external (behaivoral) data for stats and visualization. On github <https://github.com/jashubbard/itrackR>.
   * ***lookr***: provides a set of tools for analyzing
     looking-while-listening eye-tracking experiments performed by the
     Learning to Talk project. On github at
