@@ -3,7 +3,7 @@ post-acquisition summarization and analysis, and where the source code
 can be freely downloaded (i.e., you don't have to ask for it), but some
 of the stuff I've linked to lacks an explicit Open Source
 License. I'm sure the list is incomplete. If you know of something
-that seems like it ought to be included, feel free to add it. (You'll need a github account to make edits.)
+that seems like it ought to be included, feel free to add it; you can also make any other updates or corrections that seem appropriate. (You'll need a github account to make edits.)
 
 ## *R* packages ##
 
