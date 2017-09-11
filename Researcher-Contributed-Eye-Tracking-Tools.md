@@ -181,7 +181,7 @@ that seems like it ought to be included, feel free to add it; you can also make 
     activity/events. Seems current.
   * ***ETML***: on github <https://github.com/jwdink/ETML>. Matlab
     codebase. "Framework for running eyetracking experiments in
-    MATLAB," with SRR eyelink systems. Seems active.
+    MATLAB," with SRR eyelink systems. Not actively maintained.
   * ***EYE-EEG***: <http://www2.hu-berlin.de/eyetracking-eeg/> is an
     EEGLAB/Matlab plugin for working with time-locked EEG and gaze
     signals.
