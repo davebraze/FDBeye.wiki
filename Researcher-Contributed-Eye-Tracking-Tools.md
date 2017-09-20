@@ -14,8 +14,11 @@ that seems like it ought to be included, feel free to add it; you can also make 
     functions, and how to check the t to the data. On github at
     <https://github.com/MichaelSeedorff/bdots>, and CRAN at
     <https://cran.rstudio.org/web/packages/bdots/index.html>.
+  * ***EDF2R***: Minimal tool for reading SRR *edf files directly into R via RCpp. 
+    Available on github at: <https://github.com/hedderik/EDF2R/tree/master/R>. 
+    Last update in April 2016. 
   * ***edfR***: R package for reading SRR *edf files
-    directly. Codebase is both R and C++, and requires SRR's
+    directly via RCpp. Codebase is both R and C++, and requires SRR's
     edfapi. Source available on github
     <https://github.com/jashubbard/edfR>. Linux and OSX only (no
     Windows), as of May 2016.  Alternate download at SRR help forum
@@ -36,6 +39,9 @@ that seems like it ought to be included, feel free to add it; you can also make 
     data.frames. Available on github
     <https://github.com/dahtah/eyelinker> and on CRAN. 
     license statement at all.
+  * ***eyelinkReader***: Read SRR edf files directly into R via RCpp interface to the 
+    eyelink API. Available on github at: <https://github.com/tz-lom/eyelinkReader>. Last 
+    updated in March 2015. 
   * ***eyeread***: R library for reading binary data files from eyetracking 
        systems. Only works with EyeLink 1000 and 64-bit linux machines. Available on github
        <https://github.com/dalejbarr/eyeread>. 
@@ -74,7 +80,9 @@ that seems like it ought to be included, feel free to add it; you can also make 
     data (into blinks, fixations, etc.). Centered on SMI trackers, but
     includes some generally useful stuff. Available on github
     <https://github.com/RyanHope/gazetools>.
-  * ***itrackR***: Companion to edfR to facilitate merging SRR eyelink data (fixations, saccades, pupillometry) with external (behaivoral) data for stats and visualization. On github <https://github.com/jashubbard/itrackR>.
+  * ***itrackR***: Companion to edfR to facilitate merging SRR eyelink data (fixations, 
+    saccades, pupillometry) with external (behaivoral) data for stats and visualization.
+     On github <https://github.com/jashubbard/itrackR>.
   * ***lookr***: provides a set of tools for analyzing
     looking-while-listening eye-tracking experiments performed by the
     Learning to Talk project. On github at
@@ -135,6 +143,9 @@ that seems like it ought to be included, feel free to add it; you can also make 
     <http://link.springer.com/article/10.3758/s13428-012-0286-x/fulltext.html>. System
     designed to record EM with commercially available cameras. Not
     clear that included analysis tools have more general utility.
+  * ***hedfpy***: Focused on pupil size analysis with SRR eyelink systems. Incorporates 
+    blink detection/interpolation, saccade detection, filtering of pupil size signals, etc.
+    Available on github at: <https://github.com/tknapen/hedfpy>. Last updated in August 2017. 
   * ***ocupy***: on github <https://github.com/nwilming/ocupy>. Python
     codebase. "tools for analyzing eye-tracking data". last update in 2015. Also see **pyedfread**.
   * ***pyarbus***: on github
@@ -178,6 +189,9 @@ that seems like it ought to be included, feel free to add it; you can also make 
     <http://dx.doi.org/10.1007/s12021-015-9275-4>. Matlab
     toolbox. Classification and extraction of eye
     activity/events. Seems current.
+  * ***edf-converter***: Reads SRR edf files into Matlab. Features include data 
+    validation, plotting of position, pupil size, etc. Available on github at:
+    <https://github.com/uzh/edf-converter>. Last updated in September 2017. 
   * ***ETML***: on github <https://github.com/jwdink/ETML>. Matlab
     codebase. "Framework for running eyetracking experiments in
     MATLAB," with SRR eyelink systems. Not actively maintained.
@@ -203,6 +217,8 @@ that seems like it ought to be included, feel free to add it; you can also make 
     dynamic stimuli. Last release in Dec. 2015. Code available on
     SourceForge
     <https://sourceforge.net/projects/gazealyze/files/gazealyze170.zip/download>.
+  * ***GazeAnalyzer***: Geared toward SRR EyeLink data. Available on github at: 
+    <https://github.com/mrstone56/GazeAnalyzer>. Last updated in August 2015.  
   * ***iEye***: Matlab toolbox providing GUI based interface for
     interacting with eye-movement data. On Github
     <https://github.com/wemackey/iEye>. Install instructions on
