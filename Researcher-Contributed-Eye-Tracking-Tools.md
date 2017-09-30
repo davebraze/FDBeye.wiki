@@ -75,7 +75,8 @@ that seems like it ought to be included, feel free to add it; you can also make 
     used without first obtaining explicit permission from UMass. Odd.
   * ***gazepath***: Functions for fixation/saccade detection. On CRAN
     <https://cran.r-project.org/web/packages/gazepath/>. Source on
-    github <https://github.com/cran/gazepath>.
+    github <https://github.com/cran/gazepath>. Write up in *Behav Res*: 
+    <https://link.springer.com/article/10.3758/s13428-017-0909-3>.
   * ***gazetools***: Functions for processing and classifying eye gaze
     data (into blinks, fixations, etc.). Centered on SMI trackers, but
     includes some generally useful stuff. Available on github
