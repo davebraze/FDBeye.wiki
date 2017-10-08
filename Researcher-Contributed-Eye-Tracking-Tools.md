@@ -144,6 +144,9 @@ that seems like it ought to be included, feel free to add it; you can also make 
     <http://link.springer.com/article/10.3758/s13428-012-0286-x/fulltext.html>. System
     designed to record EM with commercially available cameras. Not
     clear that included analysis tools have more general utility.
+  * ***GazePointHeatMap***: Tool to generate a gaze point heat map 
+    from a csv file, based on the heat map plotter of PyGaze. Available on Github at: 
+    <https://github.com/r0ehre/GazePointHeatMap>.
   * ***hedfpy***: Focused on pupil size analysis with SRR eyelink systems. Incorporates 
     blink detection/interpolation, saccade detection, filtering of pupil size signals, etc.
     Available on github at: <https://github.com/tknapen/hedfpy>. Last updated in August 2017. 
