@@ -152,6 +152,9 @@ that seems like it ought to be included, feel free to add it; you can also make 
     Available on github at: <https://github.com/tknapen/hedfpy>. Last updated in August 2017. 
   * ***ocupy***: on github <https://github.com/nwilming/ocupy>. Python
     codebase. "tools for analyzing eye-tracking data". last update in 2015. Also see **pyedfread**.
+  * ***irf***: on github <https://github.com/r-zemblys/irf>. Eye-movement event detection using 
+    random forest. Written up here: 
+    <https://www.researchgate.net/publication/305207388_Detection_of_oculomotor_events_using_random_forest>.
   * ***pyarbus***: on github
     <https://github.com/ivanov/pyarbus>. Python codebase. Major
     functionality seems to be for extracting sample and message info
