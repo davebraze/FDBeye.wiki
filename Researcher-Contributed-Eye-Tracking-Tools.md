@@ -153,6 +153,10 @@ that seems like it ought to be included, feel free to add it; you can also make 
   * ***irf***: on github <https://github.com/r-zemblys/irf>. Eye-movement event detection using 
     random forest. Written up here: 
     <https://www.researchgate.net/publication/305207388_Detection_of_oculomotor_events_using_random_forest>.
+  * **ioHub**: integrated into PsychoPy, which is on github at <https://github.com/psychopy/psychopy>. 
+    Docs at <http://www.isolver-solutions.com/iohubdocs/index.html>.
+    ioHub is unified API for a wide range of eyetrackers, running on a separate core and optionally 
+    streaming data to HDF5 files. Supports other hardware as well and synchronises timestamps.
   * ***ocupy***: on github <https://github.com/nwilming/ocupy>. Python
     codebase. "tools for analyzing eye-tracking data". last update in 2015. Also see **pyedfread**.
   * ***pyarbus***: on github
