@@ -274,14 +274,19 @@ that seems like it ought to be included, feel free to add it; you can also make 
     <http://sourceforge.net/projects/eyepatterns/>. Looks for
     patterns/similarities in fixation sequences. Java codebase. Last
     update in 2013.
-  * ***eyetracker***: on github
-    <https://github.com/stefan-k/eyetracker>. C++ codebase. Last
-    update in 2012.
   * ***EyeTrack***, ***EyeDoctor***, ***EyeDry***, ***RoboDoc.py***:
     Designed for reading studies and for use with SRR ET
     systems. Available from Staub lab at UMass
     <https://blogs.umass.edu/eyelab/software/>. C++ codebase, some
     Python. Seems current.
+  * ***eyetracker***: on github
+    <https://github.com/stefan-k/eyetracker>. C++ codebase. Last
+    update in 2012.
+  * ***Eyetracker Output Utility***: "a program to visualize, analyze and 
+    convert gaze data of eyetracking systems from SMI (e.g., RED, iView X 
+    Hi-Speed), Tobii (e.g., T60, T120, TX300), and SR Research (e.g., 
+    EyeLink 1000)." Available at <http://www.psychology.nottingham.ac.uk/staff/wvh/eou/>. 
+    Java codebase. Source not included. License terms not stated.
   * ***OGAMA***: on github <https://github.com/avosskuehler/ogama>. 
     Data collection, fixation detection, scanpath analysis, statistics,
     saliency and heatmaps. Supports
