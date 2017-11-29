@@ -38,7 +38,6 @@ that seems like it ought to be included, feel free to add it; you can also make 
   * ***eyelinker***: Tool for converting SRR *ASC files to
     data.frames. Available on github
     <https://github.com/dahtah/eyelinker> and on CRAN. 
-    license statement at all.
   * ***eyelinkReader***: Read SRR edf files directly into R via RCpp interface to the 
     eyelink API. Available on github at: <https://github.com/tz-lom/eyelinkReader>. Last 
     updated in March 2015. 
