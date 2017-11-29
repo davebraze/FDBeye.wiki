@@ -307,7 +307,8 @@ that seems like it ought to be included, feel free to add it; you can also make 
     regional summary measures from studies of gaze behavior while
     reading. It is designed to work with Fixation Reports output by
     their proprietary *Data Viewer* software. But, I believe, the GRM
-    tool itself is freely downloadable, so I've included it on this
+    tool itself is freely downloadable, although source code is not 
+    available, so I've included it on this
     list. It can be downloaded from the SRR support forum at
     <https://www.sr-support.com/showthread.php?1289-Reading-Measures-from-Data-Viewer&highlight=Reading+Measures>.
     Access requires login via free account.
