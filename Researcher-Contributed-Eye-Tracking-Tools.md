@@ -289,23 +289,6 @@ also make any other updates or corrections that seem appropriate.
     Hi-Speed), Tobii (e.g., T60, T120, TX300), and SR Research (e.g., 
     EyeLink 1000)." Available at <http://www.psychology.nottingham.ac.uk/staff/wvh/eou/>. 
     Java codebase. Source not included. License terms not stated.
-  * ***OGAMA***: on github <https://github.com/avosskuehler/ogama>. 
-    Data collection, fixation detection, scanpath analysis, statistics,
-    saliency and heatmaps. Supports
-    Tobii, Alea Tech ET, TheEyeTribe, SMI, SmartEye, Mirametrix, EyeTechVT2, 
-    gazepoint gp3, Haytham and ITU Gazetracker devices. 
-    Also does mouse tracking. C# codebase. 
-    Creator/author stopped development and support in 2016, but makes clear his 
-    hope that someone else will take over. Seems like a nice package; someone 
-    should step up.
-  * ***VizFix***: A "tool for visualizing gaze fixations and other
-    data from eye tracking experiments." Seems to be focussed on data
-    from LC Tech devices. Objective-C codebase requires Mac OS X 10.5
-    or better. Download source at Google Code:
-    <https://code.google.com/archive/p/vizfix/source>. Authors' web
-    site is here:
-    <https://www.cs.uoregon.edu/research/cm-hci/VizFix/>. Last update
-    in 2010.
   * _**Get Reading Measures (GRM)**_: is a tool from a commercial
     vendor, SR Research. It's purpose is to extract conventional
     regional summary measures from studies of gaze behavior while
@@ -316,4 +299,21 @@ also make any other updates or corrections that seem appropriate.
     list. It can be downloaded from the SRR support forum at
     <https://www.sr-support.com/showthread.php?1289-Reading-Measures-from-Data-Viewer&highlight=Reading+Measures>.
     Access requires login via free account. Source not included.
+  * ***OGAMA***: on github <https://github.com/avosskuehler/ogama>. 
+    Data collection, fixation detection, scanpath analysis, statistics,
+    saliency and heatmaps. Supports
+    Tobii, Alea Tech ET, TheEyeTribe, SMI, SmartEye, Mirametrix, EyeTechVT2, 
+    gazepoint gp3, Haytham and ITU Gazetracker devices. 
+    Also does mouse tracking. C# codebase. 
+    Creator/author stopped development and support in 2016, but makes clear his 
+    hope that someone else will take over. Seems like a nice package; someone 
+    should step up.
+  * _**VizFix**_: A "tool for visualizing gaze fixations and other
+    data from eye tracking experiments." Seems to be focussed on data
+    from LC Tech devices. Objective-C codebase requires Mac OS X 10.5
+    or better. Download source at Google Code:
+    <https://code.google.com/archive/p/vizfix/source>. Authors' web
+    site is here:
+    <https://www.cs.uoregon.edu/research/cm-hci/VizFix/>. Last update
+    in 2010.
  
