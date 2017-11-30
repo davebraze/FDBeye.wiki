@@ -112,7 +112,9 @@ also make any other updates or corrections that seem appropriate.
   * ***VWPre***: Provides functions for preparing visual world
     eye-tracking data for statistical analysis and plotting in R.
     Designed for handling data from SRR Eyelink trackers using Sample
-    Reports created in SRR Data Viewer. Available on CRAN:
+    Reports created in SRR Data Viewer. Described in conference paper at 
+    <https://link.springer.com/chapter/10.1007/978-3-319-59424-8_25>. 
+    Available on CRAN:
     <https://cran.r-project.org/web/packages/VWPre/index.html>, and
     also on github <https://github.com/cran/VWPre>.
 
