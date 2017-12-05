@@ -121,6 +121,9 @@ also make any other updates or corrections that seem appropriate.
     syntax extensively, for speed. On Github at 
     <https://github.com/vr-vr/prepre>. Last updated Feb., 2015. 
     Also see pR, above, which may be slightly more current.
+  * ***vwp***: Preprocessing tools for Visual World data. Available on 
+    Github at <https://github.com/jacolien/vwp>. From some of the same 
+    people as VWPre, maybe a precursor. Last updated in June, 2015. 
   * ***VWPre***: Provides functions for preparing visual world
     eye-tracking data for statistical analysis and plotting in R.
     Designed for handling data from SRR Eyelink trackers using Sample
