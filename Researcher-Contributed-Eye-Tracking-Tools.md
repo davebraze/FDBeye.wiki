@@ -109,6 +109,18 @@ also make any other updates or corrections that seem appropriate.
     tools for visualization of gaze data. See heatmapanalysis() and
     scanpathPlot(). Available on github at
     <https://github.com/garyfeng/pdata>.
+  * ***pR***: "functions for preprocessing pupillary
+    response data: blink detection, downsampling,
+    filtering & smoothing, and some analysis code. Uses data.table
+    syntax extensively, for speed. On Github at 
+    <https://github.com/vr-vr/prepre>. Last updated Sept., 2015. 
+    Also see prepre, below.
+  * ***prepre***: "functions for preprocessing pupillary
+    response data: blink detection, downsampling,
+    filtering & smoothing, and some analysis code. Uses data.table
+    syntax extensively, for speed. On Github at 
+    <https://github.com/vr-vr/prepre>. Last updated Feb., 2015. 
+    Also see pR, above, which may be slightly more current.
   * ***VWPre***: Provides functions for preparing visual world
     eye-tracking data for statistical analysis and plotting in R.
     Designed for handling data from SRR Eyelink trackers using Sample
