@@ -113,7 +113,7 @@ also make any other updates or corrections that seem appropriate.
     response data: blink detection, downsampling,
     filtering & smoothing, and some analysis code. Uses data.table
     syntax extensively, for speed. On Github at 
-    <https://github.com/vr-vr/prepre>. Last updated Sept., 2015. 
+    <https://github.com/hedderik/pR>. Last updated Sept., 2015. 
     Also see prepre, below.
   * ***prepre***: "functions for preprocessing pupillary
     response data: blink detection, downsampling,
