@@ -30,7 +30,7 @@ also make any other updates or corrections that seem appropriate.
   * ***em2***: "package for computing reading time measures for
     psycholinguistics," i.e. regional reading time measures. R
     package, underlying code mostly C++. Source available on github
-    <https://github.com/cran/em2>.
+    <https://github.com/cran/em2>. Last update August, 2013.
   * ***emov***: Functions for fixation/saccade detection. On CRAN
     <https://cran.r-project.org/web/packages/emov/>. Source is
     available on github <https://github.com/schw4b/emov>.
