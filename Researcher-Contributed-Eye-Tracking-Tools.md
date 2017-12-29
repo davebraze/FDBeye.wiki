@@ -26,7 +26,7 @@ also make any other updates or corrections that seem appropriate.
     <https://github.com/jashubbard/edfR>. Linux and OSX only (no
     Windows), as of May 2016.  Alternate download at SRR help forum
     <https://www.sr-support.com/showthread.php?1416-Reading-EDF-files-in-GNU-R>
-    (requires login via free account).
+    (requires login via free account). Last update Sept. 2016.
   * ***em2***: "package for computing reading time measures for
     psycholinguistics," i.e. regional reading time measures. R
     package, underlying code mostly C++. Source available on github
