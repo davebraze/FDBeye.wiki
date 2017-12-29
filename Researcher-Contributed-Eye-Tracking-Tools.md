@@ -15,7 +15,8 @@ also make any other updates or corrections that seem appropriate.
     for the package to use, how to analyze the data using the built in
     functions, and how to check the t to the data. On github at
     <https://github.com/MichaelSeedorff/bdots>, and CRAN at
-    <https://cran.rstudio.org/web/packages/bdots/index.html>.
+    <https://cran.rstudio.org/web/packages/bdots/index.html>. Last update 
+    in October 2015.
   * ***EDF2R***: Minimal tool for reading SRR *edf files directly into R via RCpp. 
     Available on github at: <https://github.com/hedderik/EDF2R/tree/master/R>. 
     Last update in April 2016. 
