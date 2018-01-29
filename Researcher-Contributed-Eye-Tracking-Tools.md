@@ -48,7 +48,7 @@ You'll need a free [github account](https://help.github.com/articles/signing-up-
        systems. Only works with EyeLink 1000 and 64-bit linux machines. Available on github
        <https://github.com/dalejbarr/eyeread>. 
   * ***eyetracking***: Compute pixel-to-pixel and eye-to-screen
-    distances. On CRAN.
+    distances. On CRAN. Last update October, 2012.
     <https://cran.r-project.org/web/packages/eyetracking/>.
   * ***eyetrackingR***: Package oriented toward post-acquisition
     workflow, mostly for 'visual world' style studies. On CRAN
