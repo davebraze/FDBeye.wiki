@@ -5,7 +5,7 @@ of the stuff I've linked to lacks an explicit Open Source
 License. I'm sure the list is incomplete. If you know of something
 that seems like it ought to be included, feel free to add it; you can 
 also make any other updates or corrections that seem appropriate. 
-(You'll need a github account to make edits.)
+You'll need [a github account](https://help.github.com/articles/signing-up-for-a-new-github-account/) to make edits.
 
 ## *R* packages ##
 
