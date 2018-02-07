@@ -1,8 +1,14 @@
-I've kept this list short, including only tools whose focus is
-post-acquisition summarization and analysis, and where the source code
-can be freely downloaded (i.e., you don't have to ask for it), but some
-of the stuff I've linked to lacks an explicit Open Source
-License. I'm sure the list is incomplete. If you know of something
+This is a list of tools whose focus is
+post-acquisition summarization and analysis of eye movement data, and where the source code
+can be freely downloaded (i.e., you don't have to ask for it). Some of these 
+packages also include facilities for ET data acquisition, but data acquisition
+alone is not sufficient to be on the list. Some
+of the stuff included here lacks an explicit 
+License; some of it is not open source, although it is freely downloadable. Be careful. 
+Regardless, if you use any of these tools in your research, I'm sure the authors would 
+appreciate being recognized for their work through an appropriate citation.
+
+No doubt, the list is incomplete. If you know of something
 that seems like it ought to be included, feel free to add it; you can 
 also make any other updates or corrections that seem appropriate. 
 You'll need a free [github account](https://help.github.com/articles/signing-up-for-a-new-github-account/) to make edits.
