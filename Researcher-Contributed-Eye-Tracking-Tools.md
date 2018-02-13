@@ -4,7 +4,7 @@ can be freely downloaded (i.e., you don't have to ask for it). Some of these
 packages also include facilities for ET data acquisition, but data acquisition
 alone is not sufficient to be on the list. Some
 of the stuff included here lacks an explicit 
-License; some of it is not open source, although it is freely downloadable. Be careful. 
+License; some of it is not open source, although it is freely downloadable. Watch for that if it's something that concerns you.  
 Regardless, if you use any of these tools in your research, I'm sure the authors would 
 appreciate being recognized for their work through an appropriate citation.
 
