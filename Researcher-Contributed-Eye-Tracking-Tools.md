@@ -196,8 +196,8 @@ You'll need a free [github account](https://help.github.com/articles/signing-up-
     of **ocupy**.
   * ***pyeparse***: on github
     <https://github.com/pyeparse/pyeparse>. Python
-    codebase. "analyzing eye tracking data from cogntive sciences
-    experiments," SRR eyelink trackers. Last update in 2015. Seems
+    codebase. "analyzing eye tracking data from cognitive sciences
+    experiments," SRR eyelink trackers. Last update in June 2016. Seems
     active.
   * ***PyGaze***: on github
     <https://github.com/esdalmaijer/PyGaze>. Python codebase. Focussed
