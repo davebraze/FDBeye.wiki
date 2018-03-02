@@ -127,6 +127,9 @@ You'll need a free [github account](https://help.github.com/articles/signing-up-
     syntax extensively, for speed. On Github at 
     <https://github.com/vr-vr/prepre>. Last updated Feb., 2015. 
     Also see pR, above, which may be slightly more current.
+  * ***Pupil***: on github <https://github.com/RafaelOrsi/Pupil>. "Algorithm 
+    for treatment and extraction of pupil diameter data extracted with an 
+    EyeTracking platform Tobi Tx300." Last update in March, 2017.
   * ***tnt_pupilometry***, Analysis script and some utility functions for 
     pupilometry. On github at: <https://github.com/mike-lawrence/tnt_pupilometry>. 
     Last update in August 2017.
@@ -275,6 +278,11 @@ You'll need a free [github account](https://help.github.com/articles/signing-up-
     <https://github.com/jashubbard/iTrack>. "Matlab toolbox for
     importing and processing eye tracking data from EyeLink eye
     trackers".
+  * ***Pupil***: on github <https://github.com/pearsonlab/pupil>. "Task 
+    and analysis code for pupillometry studies with Tobii and Psychtoolbox." 
+    Last update in October, 2015.
+  * ***PupilPreprocessing***: on github <https://github.com/anne-urai/PupilPreprocessing>.
+    "Preprocess EyeLink pupillometry data using the FieldTrip toolbox." Last update in August, 2017.
   * ***ScanMatch***: web page
     <http://seis.bris.ac.uk/~psidg/ScanMatch/>. Described in *Behav
     Res* <http://seis.bris.ac.uk/~psidg/ScanMatch/CMTG2010.pdf>. Scan
