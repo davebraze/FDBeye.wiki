@@ -215,7 +215,7 @@ You'll need a free [github account](https://help.github.com/articles/signing-up-
     with PyGaze. On GitHub at
     <https://github.com/esdalmaijer/PyGazeAnalyser>. Parses SRR ASC
     files and SensoMotoric IDF ASCII files. Plots heatmaps, scanpaths,
-    fixation locations.
+    fixation locations. Last update in June, 2017.
   * ***Samara***: on github
     <https://github.com/m-macaskill/Samara>. Python codebase. Saccade
     analysis, SMI iView trackers. Last update in 2013.
