@@ -263,6 +263,11 @@ You'll need a free [github account](https://help.github.com/articles/signing-up-
     <https://sourceforge.net/projects/gazealyze/files/gazealyze170.zip/download>.
   * ***GazeAnalyzer***: Geared toward SRR EyeLink data. Available on github at: 
     <https://github.com/mrstone56/GazeAnalyzer>. Last updated in August 2015.  
+  * ***GazeVisToolbox***: on Mathworks at 
+     <https://www.mathworks.com/matlabcentral/fileexchange/56236-djangraw-gazevistoolbox>. 
+     "MATLAB functions and GUIs for the import, processing, and visualization of 
+      eye tracking data, especially those acquired with EyeLink and SMI trackers."
+      Last updated February, 2017.
   * ***iEye***: Matlab toolbox providing GUI based interface for
     interacting with eye-movement data. On Github
     <https://github.com/wemackey/iEye>. Install instructions on
