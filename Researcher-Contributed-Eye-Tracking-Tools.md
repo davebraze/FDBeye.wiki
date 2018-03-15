@@ -330,7 +330,8 @@ You'll need a free [github account](https://help.github.com/articles/signing-up-
     convert gaze data of eyetracking systems from SMI (e.g., RED, iView X 
     Hi-Speed), Tobii (e.g., T60, T120, TX300), and SR Research (e.g., 
     EyeLink 1000)." Available at <http://www.psychology.nottingham.ac.uk/staff/wvh/eou/>. 
-    Java codebase. Source not included. License terms not stated.
+    Java codebase. Source not included. Contains a copyright notice, and the 
+    statement "All rights reserved", but no explicit license. Last update in July, 2016.
   * _**Get Reading Measures (GRM)**_: is a tool from a commercial
     vendor, SR Research. It's purpose is to extract conventional
     regional summary measures from studies of gaze behavior while
