@@ -351,6 +351,9 @@ You'll need a free [github account](https://help.github.com/articles/signing-up-
     Creator/author stopped development and support in 2016, but makes clear his 
     hope that someone else will take over. Seems like a nice package; someone 
     should step up.
+  * ***Sense.me***: on github <https://github.com/njss/Sense.me>. Dashboard that provides 
+    some interesting looking interactive visualizations of ET data. Not clear what input 
+    formats are accepted. Last updated in October 2016.
   * _**VizFix**_: A "tool for visualizing gaze fixations and other
     data from eye tracking experiments." Seems to be focussed on data
     from LC Tech devices. Objective-C codebase requires Mac OS X 10.5
