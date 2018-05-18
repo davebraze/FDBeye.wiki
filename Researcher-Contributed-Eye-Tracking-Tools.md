@@ -219,7 +219,7 @@ You'll need a free [github account](https://help.github.com/articles/signing-up-
     files and SensoMotoric IDF ASCII files. Plots heatmaps, scanpaths,
     fixation locations. Last update in June, 2017.
   * ***Microsaccade-Toolbox-in-Python***: on github
-    <https://github.com/dmardanbeigi/Microsaccade-Toolbox-in-Python/blob/master/README.md>. A python implementation for extracting microsaccades in python based on the algorithm proposed by Engbert et al. (2006). Last update in 2018.
+    <https://github.com/dmardanbeigi/Microsaccade-Toolbox-in-Python>. A python implementation for extracting microsaccades in python based on the algorithm proposed by Engbert et al. (2006). Last update in 2018.
   * ***Samara***: on github
     <https://github.com/m-macaskill/Samara>. Python codebase. Saccade
     analysis, SMI iView trackers. Last update in 2013.
