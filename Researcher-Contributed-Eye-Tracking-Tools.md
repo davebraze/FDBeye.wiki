@@ -192,6 +192,8 @@ You'll need a free [github account](https://help.github.com/articles/signing-up-
     streaming data to HDF5 files. Supports other hardware as well and synchronises timestamps.
   * ***ocupy***: on github <https://github.com/nwilming/ocupy>. Python
     codebase. "tools for analyzing eye-tracking data". last update in 2015. Also see **pyedfread**.
+  * ***PSOVIS***: on github
+    <https://github.com/dmardanbeigi/PSOVIS>. a python code for extracitng post saccadic oscillations from eye movement data. Last update in 2017.
   * ***pyarbus***: on github
     <https://github.com/ivanov/pyarbus>. Python codebase. Major
     functionality seems to be for extracting sample and message info
@@ -216,6 +218,8 @@ You'll need a free [github account](https://help.github.com/articles/signing-up-
     <https://github.com/esdalmaijer/PyGazeAnalyser>. Parses SRR ASC
     files and SensoMotoric IDF ASCII files. Plots heatmaps, scanpaths,
     fixation locations. Last update in June, 2017.
+  * ***Microsaccade-Toolbox-in-Python***: on github
+    <https://github.com/dmardanbeigi/Microsaccade-Toolbox-in-Python/blob/master/README.md>. A python implementation for extracting microsaccades in python based on the algorithm proposed by Engbert et al. (2006). Last update in 2018.
   * ***Samara***: on github
     <https://github.com/m-macaskill/Samara>. Python codebase. Saccade
     analysis, SMI iView trackers. Last update in 2013.
