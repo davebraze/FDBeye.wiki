@@ -321,7 +321,8 @@ You'll need a free [github account](https://help.github.com/articles/signing-up-
     and collection of gaze patterns over dynamic images. Project home
     page on wordpress <https://thediemproject.wordpress.com/>. Looks
     fairly polished, but no recent development (since 2010).
-  * ***EyeAnalyzer***: on github <>. Visual Basic codebase. A tool for measuring fixations in studies where the subject 
+  * ***EyeAnalyzer***: on github <https://github.com/SERESLab/EyeAnalyzer>. Visual Basic 
+    codebase. A tool for measuring fixations in studies where the subject 
     views several different   stimuli over the course of the recorded session. It works by parsing 
     XML data from an eye-tracking device and measuring fixations that fall within specified areas 
     of interest (AOIs) over the time interval specified by for each stimulus. Screen-capture video 
