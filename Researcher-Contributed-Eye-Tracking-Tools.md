@@ -342,6 +342,10 @@ You'll need a free [github account](https://help.github.com/articles/signing-up-
     EyeLink 1000)." Available at <http://www.psychology.nottingham.ac.uk/staff/wvh/eou/>. 
     Java codebase. Source not included. Contains a copyright notice, and the 
     statement "All rights reserved", but no explicit license. Last update in July, 2016.
+  * ***fixation-correction-vizmanip***: On github <https://github.com/SERESLab/fixation-correction-vizmanip>. 
+    Java codebase. This tool allows the user to visualize 
+    fixations and make changes to their locations using a simple drag and drop functionality 
+    to correct fixations manually. Last update in December, 2017.
   * _**Get Reading Measures (GRM)**_: is a tool from a commercial
     vendor, SR Research. It's purpose is to extract conventional
     regional summary measures from studies of gaze behavior while
