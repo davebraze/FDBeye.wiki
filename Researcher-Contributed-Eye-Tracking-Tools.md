@@ -355,7 +355,9 @@ You'll need a free [github account](https://help.github.com/articles/signing-up-
     available, so I've included it on this
     list. It can be downloaded from the SRR support forum at
     <https://www.sr-support.com/showthread.php?1289-Reading-Measures-from-Data-Viewer&highlight=Reading+Measures>.
-    Access requires login via free account. Source not included.
+    Access requires login via free account. Source not included.  
+  * ***itrace-gaze-analysis***: On github <https://github.com/SERESLab/itrace-gaze-analysis>. 
+    Java codebase. Analyses iTrace gaze data. Last update in December, 2014.
   * ***OGAMA***: on github <https://github.com/avosskuehler/ogama>. 
     Data collection, fixation detection, scanpath analysis, statistics,
     saliency and heatmaps. Supports
