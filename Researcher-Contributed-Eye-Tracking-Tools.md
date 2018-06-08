@@ -164,6 +164,9 @@ You'll need a free [github account](https://help.github.com/articles/signing-up-
   * ***eyecode***: On github <https://github.com/synesthesiam/eyecode>. Python library 
     for analyzing computer programmer gaze data, built on top of pandas and scipy. 
     Last update in January, 2018.
+  * ***eyecode-tools***: On github <https://github.com/synesthesiam/eyecode-tools>. Code used in 
+    analysis of experiment described here: <https://arxiv.org/abs/1304.5257>. Also see *eyecode* above
+    as it seems to supersede this repo. Last update in May, 2013.
   * ***eyegaze***: on github <https://github.com/ecekt/eyegaze>. This code "implements 
      an analysis of group behaviour in multi-user eye-tracking studies." Last update 
      in May, 2017.
