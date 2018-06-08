@@ -161,6 +161,9 @@ You'll need a free [github account](https://help.github.com/articles/signing-up-
   * ***eventdetect***: on github
     <https://github.com/gian/eventdetect>. Repository of event
     detection algorithms. Python codebase. Last update in 2015.
+  * ***eyecode***: On github <https://github.com/synesthesiam/eyecode>. Python library 
+    for analyzing computer programmer gaze data, built on top of pandas and scipy. 
+    Last update in January, 2018.
   * ***eyegaze***: on github <https://github.com/ecekt/eyegaze>. This code "implements 
      an analysis of group behaviour in multi-user eye-tracking studies." Last update 
      in May, 2017.
