@@ -175,6 +175,8 @@ You'll need a free [github account](https://help.github.com/articles/signing-up-
     wrapper with automation for UMass tools (*EyeDoctor*
     etc.). Possibly superceded by *RoboDoc.py*. Python codebase. Last
     update in 2007.
+  * ***fixation-correction-sourcecode***: On github <https://github.com/SERESLab/fixation-correction-sourcecode>.
+    Automated "correction" of fixation locations. Last update in August, 2016.
   * ***GazeParser***: "an open-source library for low-cost eye
     tracking and data analysis; it includes libraries for data
     recording and analysis." On sourceforge at
