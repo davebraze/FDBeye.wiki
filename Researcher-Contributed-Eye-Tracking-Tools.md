@@ -84,6 +84,10 @@ You'll need a free [github account](https://help.github.com/articles/signing-up-
     <https://cran.r-project.org/web/packages/gazepath/>. Source on
     github <https://github.com/cran/gazepath>. Write up in *Behav Res*: 
     <https://link.springer.com/article/10.3758/s13428-017-0909-3>.
+  * ***gazer***: Functions for reading raw eye-tracking data, formatting it for 
+    growth curve analysis, converting from gaze coordinates to areas of interest, 
+    binning, aggregating, etc. On github at <https://github.com/dmirman/gazer>. 
+    Last update: July, 2018. 
   * ***gazetools***: Functions for processing and classifying eye gaze
     data (into blinks, fixations, etc.). Centered on SMI trackers, but
     includes some generally useful stuff. Available on github
