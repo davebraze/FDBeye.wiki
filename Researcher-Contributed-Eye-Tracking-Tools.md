@@ -269,6 +269,9 @@ You'll need a free [github account](https://help.github.com/articles/signing-up-
     <https://github.com/racheldenison/eyetrack-tools>. "Tools for
     interfacing between EyeLink 1000 and Psychtoolbox (Matlab)". No
     updates since April 2014.
+  * ***eye_tracking_tobii***: on github <https://github.com/blri/eye_tracking_tobii>. 
+    Tools to process data from Tobii systems: Elan annotation, visual world paradigm. 
+    Last update in September 2016. 
   * ***FieldTrip***: Primarily geared toward EEG/MEG data work, but
     also includes some functions for working with SRR ET
     data. Developed at the
@@ -384,6 +387,12 @@ You'll need a free [github account](https://help.github.com/articles/signing-up-
   * ***Sense.me***: on github <https://github.com/njss/Sense.me>. Dashboard that provides 
     some interesting looking interactive visualizations of ET data. Not clear what input 
     formats are supported. Javascript codebase. Last updated in October 2016.
+  * ***tobii_eyetracker_csv_reading***: on github <https://github.com/FH-Potsdam/tobii_eyetracker_csv_reading>.
+    Read Tobii sourced csv files in the Processing language (<processing.org>). 
+    Last update in January 2014.
+  * ***tobii_eyetracker_processing***: on github <https://github.com/fabianmoronzirfas/tobii_eyetracker_processing>.
+    Make plots and animations of Tobii ET data using the Processing language (<processing.org>). 
+    Last update in May 2014.
   * _**VizFix**_: A "tool for visualizing gaze fixations and other
     data from eye tracking experiments." Seems to be focussed on data
     from LC Tech devices. Objective-C codebase requires Mac OS X 10.5
