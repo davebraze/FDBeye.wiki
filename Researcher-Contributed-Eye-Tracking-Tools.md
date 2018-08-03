@@ -254,6 +254,9 @@ You'll need a free [github account](https://help.github.com/articles/signing-up-
   * ***edf-converter***: Reads SRR edf files into Matlab. Features include data 
     validation, plotting of position, pupil size, etc. Available on github at:
     <https://github.com/uzh/edf-converter>. Last updated in September 2017. 
+  * ***EegAndEye***: MATLAB scripts for EEG/eye position data analysis built on EEGLAB. 
+    Available on github at <https://github.com/djangraw/EegAndEye>. 
+    Last update in June 2018.
   * ***ETML***: on github <https://github.com/jwdink/ETML>. Matlab
     codebase. "Framework for running eyetracking experiments in
     MATLAB," with SRR eyelink systems. Not actively maintained.
