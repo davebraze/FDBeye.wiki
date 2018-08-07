@@ -319,6 +319,10 @@ You'll need a free [github account](https://help.github.com/articles/signing-up-
     <http://seis.bris.ac.uk/~psidg/ScanMatch/>. Described in *Behav
     Res* <http://seis.bris.ac.uk/~psidg/ScanMatch/CMTG2010.pdf>. Scan
     path analysis. Matlab toolbox. Last update 2009.
+  * ***srt_paradigm***:  Code for the Saccadic Reaction Time paradigm. 
+    See write up in <http://doi.org/10.1371/journal.pone.0136548.s010>.
+    Available on github at <https://github.com/mvdoc/srt_paradigm>. 
+    Last update in February 2016.
   * ***TimeStudio***: A general purpose workflow system that includes
     some components for processing gaze data from Tobii ET
     systems. Project URL is <http://timestudioproject.com/>. Also
