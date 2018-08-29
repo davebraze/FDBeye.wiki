@@ -93,6 +93,9 @@ You'll need a free [github account](https://help.github.com/articles/signing-up-
     data (into blinks, fixations, etc.). Centered on SMI trackers, but
     includes some generally useful stuff. Available on github
     <https://github.com/RyanHope/gazetools>.
+  * ***hybridEyeEEG***: Functions for processing data from experiments containing EEG 
+    recording and eyetracking. ET bit seems focused on SRR eyelink systems. Available 
+    on github at <https://github.com/mayenok/hybridEyeEEG>. Last update: June 2017.
   * ***itrackR***: Companion to edfR to facilitate merging SRR eyelink data (fixations, 
     saccades, pupillometry) with external (behaivoral) data for stats and visualization.
      On github <https://github.com/jashubbard/itrackR>.
