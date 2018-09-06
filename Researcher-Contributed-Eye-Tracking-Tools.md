@@ -5,7 +5,7 @@ packages also include facilities for ET data acquisition, but data acquisition
 alone is not sufficient to be on the list. Some
 of the stuff included here lacks an explicit 
 License; some of it is not open source, although it is freely downloadable. Watch for that if it's something that concerns you. Regardless, if you use any of these tools in your research, I'm sure the authors would 
-appreciate being recognized for their work through an appropriate citation.
+appreciate being recognized for their work through an appropriate citation; I know I would.
 
 The list is incomplete, no doubt. If you know of something
 that seems like it ought to be included, feel free to add it; you can 
