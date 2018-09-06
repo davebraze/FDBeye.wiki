@@ -292,6 +292,11 @@ You'll need a free [github account](https://help.github.com/articles/signing-up-
     <https://sourceforge.net/projects/gazealyze/files/gazealyze170.zip/download>.
   * ***GazeAnalyzer***: Geared toward SRR EyeLink data. Available on github at: 
     <https://github.com/mrstone56/GazeAnalyzer>. Last updated in August 2015.  
+  * ***gaze-audio-threshold***: Software for estimating detection and discrimination 
+    thresholds in audio and visual domains. Available on gitub 
+    <https://github.com/VisionResearchBlog/gaze-audio-threshold>. Mostly centered
+    around data collection, but includes some facility for data processing. 
+    Seems SRR eyelink -centric. Last update in July 2017.
   * ***GazeVisToolbox***: on Mathworks at 
      <https://www.mathworks.com/matlabcentral/fileexchange/56236-djangraw-gazevistoolbox>. 
      "MATLAB functions and GUIs for the import, processing, and visualization of 
