@@ -98,7 +98,9 @@ You'll need a free [github account](https://help.github.com/articles/signing-up-
     on github at <https://github.com/mayenok/hybridEyeEEG>. Last update: June 2017.
   * ***itrackR***: Companion to edfR to facilitate merging SRR eyelink data (fixations, 
     saccades, pupillometry) with external (behaivoral) data for stats and visualization.
-     On github <https://github.com/jashubbard/itrackR>.
+     On github <https://github.com/jashubbard/itrackR>. Last update in April 2017. Also 
+     see entry for iTrack for 
+     matlab toolbox from same author, although it may be less current.
   * ***lookr***: provides a set of tools for analyzing
     looking-while-listening eye-tracking experiments performed by the
     Learning to Talk project. On github at
@@ -312,7 +314,8 @@ You'll need a free [github account](https://help.github.com/articles/signing-up-
   * ***iTrack***: on github
     <https://github.com/jashubbard/iTrack>. "Matlab toolbox for
     importing and processing eye tracking data from EyeLink eye
-    trackers".
+    trackers". Last update in Nov. 2015. Also see entry for *iTrackR* 
+    for R package from same author, which may be more current.
   * ***Pupil***: on github <https://github.com/pearsonlab/pupil>. "Task 
     and analysis code for pupillometry studies with Tobii and Psychtoolbox." 
     Last update in October, 2015.
