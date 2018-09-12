@@ -260,7 +260,7 @@ to make edits.
     the algorithm proposed by Engbert et al. (2006). Last update in 2018.
   * ***readTobiiGlasses***: Visualization and analysis functions for Tobii mobile ET. 
     Available on Github at <https://github.com/ivan866/readTobiiGlasses>. Last update
-    in Sept 2017.
+    in June 2018 (see active branches). Still in sporadic development, more like a bunch of scripts than a finished tool. Aimed at combining different data channels together, including IMU sensor data from gyroscope inside the Tobii Glasses 2 and EUDICO ELAN annotations, forming a pivot table with groupings on data channels. Project also mirrored on GitLab under the same name, and has a more elaborate Wiki there.
   * ***Samara***: on github <https://github.com/m-macaskill/Samara>. Python
     codebase. Saccade analysis, SMI iView trackers. Last update in 2013.
 
