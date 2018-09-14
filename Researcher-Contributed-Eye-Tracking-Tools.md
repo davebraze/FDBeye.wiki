@@ -231,6 +231,8 @@ to make edits.
   * ***ocupy***: on github <https://github.com/nwilming/ocupy>. Python
     codebase. "tools for analyzing eye-tracking data". last update
     in 2015. Also see **pyedfread**.
+  * ***ParseEyeLinkAscFiles***: Read EyeLink .asc data files info into Python as 
+    Pandas dataframes. Available on github at <https://github.com/djangraw/ParseEyeLinkAscFiles>. Last update in August 2018.
   * ***PSOVIS***: on github <https://github.com/dmardanbeigi/PSOVIS>. a
     python code for extracitng post saccadic oscillations from eye movement
     data. Last update in 2017.
