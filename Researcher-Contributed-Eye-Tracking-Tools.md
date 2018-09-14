@@ -260,9 +260,13 @@ to make edits.
     <https://github.com/dmardanbeigi/Microsaccade-Toolbox-in-Python>. A
     python implementation for extracting microsaccades in python based on
     the algorithm proposed by Engbert et al. (2006). Last update in 2018.
-  * ***readTobiiGlasses***: Visualization and analysis functions for Tobii mobile ET. 
-    Available on Github at <https://github.com/ivan866/readTobiiGlasses>. Last update
-    in June 2018. Under sporadic development. Aims to combine various data channels: IMU sensor data from Tobii Glass gyroscope, EUDICO ELAN annotations. Also mirrored on GitLab under the same name, and has a more elaborate Wiki there.
+  * ***readTobiiGlasses***: Visualization and analysis functions for Tobii
+    mobile ET.  Available on Github at
+    <https://github.com/ivan866/readTobiiGlasses>. Last update in
+    June 2018. Under sporadic development. Aims to combine various data
+    channels: IMU sensor data from Tobii Glass gyroscope, EUDICO ELAN
+    annotations. Also mirrored on GitLab under the same name, and has a
+    more elaborate Wiki there.
   * ***Samara***: on github <https://github.com/m-macaskill/Samara>. Python
     codebase. Saccade analysis, SMI iView trackers. Last update in 2013.
 
