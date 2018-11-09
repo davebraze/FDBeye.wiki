@@ -177,14 +177,14 @@ to make edits.
   * ***DynAOI***: on launchpad <https://launchpad.net/dynaoi>. Described in
     *Behav Res*
     <https://www.iwm-tuebingen.de/cybermedia/dynaoi/PapenmeierHuffBRM.pdf>. Analysis
-    of EM in relation to moving objects. Python codebase, relies on Blender
+    of EM in relation to moving objects. Relies on Blender
     for some functions. Last update in 2011.
   * ***EMDAT***: A library for processing eye gaze data exported from Tobii
     studio software. Available from authors' web site
     <https://www.cs.ubc.ca/~skardan/EMDAT/>. Last update in 2012.
   * ***eventdetect***: on github
     <https://github.com/gian/eventdetect>. Repository of event detection
-    algorithms. Python codebase. Last update in 2015.
+    algorithms. Last update in 2015.
   * ***eyecode***: On github
     <https://github.com/synesthesiam/eyecode>. Python library for analyzing
     computer programmer gaze data, built on top of pandas and scipy.  Last
@@ -200,7 +200,7 @@ to make edits.
   * ***EyeSimplify***: web site at
     <http://www.cl.uni-heidelberg.de/seminare/studpro06/eyesimplify/>. Convenience
     wrapper with automation for UMass tools (*EyeDoctor* etc.). Possibly
-    superceded by *RoboDoc.py*. Python codebase. Last update in 2007.
+    superceded by *RoboDoc.py*. Last update in 2007.
   * ***fixation-correction-sourcecode***: On github
     <https://github.com/SERESLab/fixation-correction-sourcecode>.
     Automated "correction" of fixation locations. Last update in August,
@@ -228,26 +228,26 @@ to make edits.
     unified API for a wide range of eyetrackers, running on a separate core
     and optionally streaming data to HDF5 files. Supports other hardware as
     well and synchronises timestamps.
-  * ***ocupy***: on github <https://github.com/nwilming/ocupy>. Python
-    codebase. "tools for analyzing eye-tracking data". last update
-    in 2015. Also see **pyedfread**.
+  * ***ocupy***: on github <https://github.com/nwilming/ocupy>. "tools for analyzing 
+    eye-tracking data". last update in 2015. Also see **pyedfread**.
   * ***ParseEyeLinkAscFiles***: Read EyeLink .asc data files info into Python as 
-    Pandas dataframes. Available on github at <https://github.com/djangraw/ParseEyeLinkAscFiles>. Last update in August 2018.
+    Pandas dataframes. Available on github at <https://github.com/djangraw/ParseEyeLinkAscFiles>. 
+    Last update in August 2018.
   * ***PSOVIS***: on github <https://github.com/dmardanbeigi/PSOVIS>. a
     python code for extracitng post saccadic oscillations from eye movement
     data. Last update in 2017.
-  * ***pyarbus***: on github <https://github.com/ivanov/pyarbus>. Python
-    codebase. Major functionality seems to be for extracting sample and
+  * ***pyarbus***: on github <https://github.com/ivanov/pyarbus>. Major 
+    functionality seems to be for extracting sample and
     message info from SRR *asc files. Last update in 2013.
   * ***pyedfread***: on github <https://github.com/nwilming/pyedfread>. "A
     utility that parses SR research EDF data files into pandas DataFrames."
     From the author of **ocupy**.
   * ***pyeparse***: on github
-    <https://github.com/pyeparse/pyeparse>. Python codebase. "analyzing eye
+    <https://github.com/pyeparse/pyeparse>. Tools for "analyzing eye
     tracking data from cognitive sciences experiments," SRR eyelink
     trackers. Last update in June 2016. Seems active.
-  * ***PyGaze***: on github <https://github.com/esdalmaijer/PyGaze>. Python
-    codebase. Focussed on data collection "programming of eyetracking
+  * ***PyGaze***: on github <https://github.com/esdalmaijer/PyGaze>. Focussed on 
+    data collection "programming of eyetracking
     experiments". Web site at <http://www.pygaze.org/>. Also see BRM paper
     <http://link.springer.com/article/10.3758%2Fs13428-013-0422-2>. Actively
     developed.
@@ -267,8 +267,8 @@ to make edits.
     channels: IMU sensor data from Tobii Glass gyroscope, EUDICO ELAN
     annotations. Also mirrored on GitLab under the same name, and has a
     more elaborate Wiki there.
-  * ***Samara***: on github <https://github.com/m-macaskill/Samara>. Python
-    codebase. Saccade analysis, SMI iView trackers. Last update in 2013.
+  * ***Samara***: on github <https://github.com/m-macaskill/Samara>. Saccade analysis, 
+    SMI iView trackers. Last update in 2013.
   * ***tobii_glasses2_utils***: on github <https://github.com/pearsonlab/tobii_glasses2_utils>. 
     Utilities to record and process Tobii Glasses 2 eye-tracking data. Last update in April 2016.
 
@@ -291,8 +291,8 @@ to make edits.
   * ***EegAndEye***: MATLAB scripts for EEG/eye position data analysis
     built on EEGLAB.  Available on github at
     <https://github.com/djangraw/EegAndEye>.  Last update in June 2018.
-  * ***ETML***: on github <https://github.com/jwdink/ETML>. Matlab
-    codebase. "Framework for running eyetracking experiments in MATLAB,"
+  * ***ETML***: on github <https://github.com/jwdink/ETML>. "Framework for 
+    running eyetracking experiments in MATLAB,"
     with SRR eyelink systems. Not actively maintained.
   * ***eyetracking***: on github <https://github.com/dwyatte/eyetracking>. 
     Scripts for analyzing eye tracking data from Tobii eye trackers. Last 
