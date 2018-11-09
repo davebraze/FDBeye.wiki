@@ -269,6 +269,8 @@ to make edits.
     more elaborate Wiki there.
   * ***Samara***: on github <https://github.com/m-macaskill/Samara>. Python
     codebase. Saccade analysis, SMI iView trackers. Last update in 2013.
+  * ***tobii_glasses2_utils***: on github <https://github.com/pearsonlab/tobii_glasses2_utils>. 
+    Utilities to record and process Tobii Glasses 2 eye-tracking data. Last update in April 2016.
 
 ## *Matlab* toolkits ##
 
