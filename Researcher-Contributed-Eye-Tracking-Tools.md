@@ -294,6 +294,9 @@ to make edits.
   * ***ETML***: on github <https://github.com/jwdink/ETML>. Matlab
     codebase. "Framework for running eyetracking experiments in MATLAB,"
     with SRR eyelink systems. Not actively maintained.
+  * ***eyetracking***: on github <https://github.com/dwyatte/eyetracking>. 
+    Scripts for analyzing eye tracking data from Tobii eye trackers. Last 
+    update in March 2013.
   * ***EYE-EEG***: <http://www2.hu-berlin.de/eyetracking-eeg/> is an
     EEGLAB/Matlab plugin for working with time-locked EEG and gaze signals.
   * ***EyeMMV***: on github <https://github.com/krasvas/EyeMMV>. Matlab
