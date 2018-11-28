@@ -354,6 +354,9 @@ to make edits.
   * ***Pupil***: on github <https://github.com/pearsonlab/pupil>. "Task and
     analysis code for pupillometry studies with Tobii and Psychtoolbox."
     Last update in October, 2015.
+  * ***Nonlinear Curvefitting for Psycholinguistic (and other) Data***: on 
+    Open Science Framework <https://osf.io/4atgv/>. Useful for fitting curves
+    to visual world data. Last update in May of 2018.
   * ***PupilPreprocessing***: on github
     <https://github.com/anne-urai/PupilPreprocessing>.  "Preprocess EyeLink
     pupillometry data using the FieldTrip toolbox." Last update in August,
