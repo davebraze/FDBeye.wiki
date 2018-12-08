@@ -7,10 +7,10 @@ an explicit License, and some of it is not open source, although it is freely
 downloadable. Watch for that if it's something that concerns
 you. Regardless, if you use any of these tools in your research, I'm sure
 the authors would appreciate being recognized for their work through an
-appropriate citation; I know I would.
+appropriate citation. I know I would.
 
 The list is incomplete, no doubt. If you know of something that seems like
-it ought to be included, feel free to add it; you can also make any updates
+it ought to be included, feel free to add it; this is a wiki, after all. You can also make any updates
 or corrections to existing entries that seem appropriate.  You'll need a
 free
 [github account](https://help.github.com/articles/signing-up-for-a-new-github-account/)
