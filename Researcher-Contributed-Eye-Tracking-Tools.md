@@ -215,6 +215,10 @@ to make edits.
   * ***GazePointHeatMap***: Tool to generate a gaze point heat map from a
     csv file, based on the heat map plotter of PyGaze. Available on Github
     at: <https://github.com/r0ehre/GazePointHeatMap>.
+  * ***hdf2wide***: Converts EDQ data from iohub hdf5 format to a wide table format.
+    Geared toward use with ET data collected with Psychopy/iohub.
+    Available on Github at <https://github.com/dmardanbeigi/hdf2wide>. Last update in
+    March 2015. 
   * ***hedfpy***: Focused on pupil size analysis with SRR eyelink
     systems. Incorporates blink detection/interpolation, saccade detection,
     filtering of pupil size signals, etc.  Available on github at:
