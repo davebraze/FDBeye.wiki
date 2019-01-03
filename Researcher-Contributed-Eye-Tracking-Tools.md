@@ -274,11 +274,9 @@ to make edits.
   * ***Samara***: on github <https://github.com/m-macaskill/Samara>. Saccade analysis, 
     SMI iView trackers. Last update in 2013.
   * ***SideEye***: On github at <https://github.com/amnda-d/sideeye>. Package for 
-     processing eye tracking data from EyeTrack and Experiment Builder. 
-     Focus is on eye-tracking-while-reading data. Currently, SideEye only parses .DA1 data files as 
-     produced by the ***EyeTrack***/***EyeDoctor***/***EyeDry***/***RoboDoc.py*** suite 
-     of tools (linked elsewhere on this list). As those tools work only with SRR eyelink systems,
-     SideEye is similarly limited. API documentation at 
+     processing eye tracking data from SRR eyelink systems via the ***EyeTrack***/***EyeDoctor***/***EyeDry***
+     suite of tools (linked elsewhere on this list). Currently, SideEye only parses .DA1 data files as 
+     produced by that tool chain. Focus is on eye-tracking-while-reading data. API documentation at 
      <http://sideeye.readthedocs.io/en/latest/index.html>. Last update in Nov. 2018. 
   * ***tobii_glasses2_utils***: on github <https://github.com/pearsonlab/tobii_glasses2_utils>. 
     Utilities to record and process Tobii Glasses 2 eye-tracking data. Last update in April 2016.
