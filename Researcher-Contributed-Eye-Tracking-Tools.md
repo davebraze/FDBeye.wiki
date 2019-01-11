@@ -120,6 +120,9 @@ to make edits.
      looking-while-listening data. Sequel to lookr. Follows tidyverse
      R-programming and tries to be lab- and device-agnostic.  Source on
      github at: <https://github.com/tjmahr/littlelisteners>.
+  * ***PupillometryR***: Functions to pre-process and analyze simple 
+    pupil experiments. Source on github: <https://github.com/samhforbes/PupillometryR>. 
+    last update in Jan. 2019.
   * ***pupilParse***: Helper functions for processing pupillometry data:
     "the present package is currently of alpha quality - use at your own
     risk." Source on github: <https://github.com/thohag/pupilParse>.
