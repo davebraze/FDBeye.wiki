@@ -112,6 +112,9 @@ to make edits.
     <https://github.com/jashubbard/itrackR>. Last update in
     April 2017. Also see entry for iTrack for matlab toolbox from same
     author, although it may be less current.
+  * ***itrak***: Functions for processing data from visual attention experiments: 
+    attention bias and pupillometry. Last update in Nov. 2018. Available on github
+    at <https://github.com/jashu/itrak>.
   * ***lookr***: provides a set of tools for analyzing
     looking-while-listening eye-tracking experiments performed by the
     Learning to Talk project. On github at
@@ -235,6 +238,8 @@ to make edits.
     unified API for a wide range of eyetrackers, running on a separate core
     and optionally streaming data to HDF5 files. Supports other hardware as
     well and synchronises timestamps.
+  * ***NivLink***: Pre-process data from SRR eyelink systems. Some functions for pupillometry. 
+    Last update in Sept. 2018. Available on github at <https://github.com/nivlab/NivLink>. 
   * ***ocupy***: on github <https://github.com/nwilming/ocupy>. "tools for analyzing 
     eye-tracking data". last update in 2015. Also see **pyedfread**.
   * ***ParseEyeLinkAscFiles***: Read EyeLink .asc data files info into Python as 
@@ -281,6 +286,8 @@ to make edits.
      suite of tools (linked elsewhere on this list). Currently, SideEye only parses .DA1 data files as 
      produced by that tool chain. Focus is on eye-tracking-while-reading data. API documentation at 
      <http://sideeye.readthedocs.io/en/latest/index.html>. Last update in Nov. 2018. 
+  * ***sp_tool***: Smooth pursuit detection tool for ET recordings. Last update in Nov. 2018. 
+    Available on github at <https://github.com/MikhailStartsev/sp_tool>.
   * ***tobii_glasses2_utils***: on github <https://github.com/pearsonlab/tobii_glasses2_utils>. 
     Utilities to record and process Tobii Glasses 2 eye-tracking data. Last update in April 2016.
 
@@ -303,9 +310,13 @@ to make edits.
   * ***EegAndEye***: MATLAB scripts for EEG/eye position data analysis
     built on EEGLAB.  Available on github at
     <https://github.com/djangraw/EegAndEye>.  Last update in June 2018.
+  * ***et_tools***: utilities for processing ET data. Last update in June 2018.
+    Available on github at <https://github.com/JohnFranchak/et_tools>.
   * ***ETML***: on github <https://github.com/jwdink/ETML>. "Framework for 
     running eyetracking experiments in MATLAB,"
     with SRR eyelink systems. Not actively maintained.
+  * ***eye_tracking_tobii***: tools to process data recorded by Tobii Studio. 
+    Last update in Sept. 2016. Available on github at <https://github.com/blri/eye_tracking_tobii>.
   * ***eyetracking***: on github <https://github.com/dwyatte/eyetracking>. 
     Scripts for analyzing eye tracking data from Tobii eye trackers. Last 
     update in March 2013.
