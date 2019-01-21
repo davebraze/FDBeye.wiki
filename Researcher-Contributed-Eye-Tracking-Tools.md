@@ -123,23 +123,6 @@ to make edits.
      looking-while-listening data. Sequel to lookr. Follows tidyverse
      R-programming and tries to be lab- and device-agnostic.  Source on
      github at: <https://github.com/tjmahr/littlelisteners>.
-  * ***PupillometryR***: Functions to pre-process and analyze simple 
-    pupil experiments. Source on github: <https://github.com/samhforbes/PupillometryR>. 
-    last update in Jan. 2019.
-  * ***pupilParse***: Helper functions for processing pupillometry data:
-    "the present package is currently of alpha quality - use at your own
-    risk." Source on github: <https://github.com/thohag/pupilParse>.
-  * ***pupilPlot***: Uses shiny to plot pupil data. Source on github at:
-    <https://github.com/thohag/pupilPlot>.
-  * ***readSMI***: Function to read SMI eye-tracker files into R
-    data.table. Must first manually "convert your iViewX data files (idf)
-    to plain text with the IDF Converter before using this package." Source
-    on github at <https://github.com/thohag/readSMI>.
-  * ***saccades***: Functions for fixation/saccade detection. On CRAN
-    <https://cran.r-project.org/web/packages/saccades/>. Source on github
-    <https://github.com/tmalsburg/saccades>.
-  * ***ScaSim***: Tools for analyzing scanpaths
-    <https://github.com/tmalsburg/scanpath>
   * ***pdata***: Purports to "Process data analysis and visualization for
     large scale educational assessments" but also includes some tools for
     visualization of gaze data. See heatmapanalysis() and
@@ -159,7 +142,29 @@ to make edits.
     <https://github.com/RafaelOrsi/Pupil>. "Algorithm for treatment and
     extraction of pupil diameter data extracted with an EyeTracking
     platform Tobi Tx300." Last update in March, 2017.
-  * ***tnt_pupilometry***, Analysis script and some utility functions for
+ * ***pupillometry***: Functions for preprocessing pupillometry data: interpolation, 
+    smoothing, and baseline correction. Implements methods described in Mathôt et al. (2018)
+    <https://link.springer.com/article/10.3758/s13428-017-1007-2>. Import function currently
+    limited to BeGaze/SMI eyetrackers. Code available on github at
+    <https://github.com/dr-JT/pupillometry>. Last updated in Jan. 2019.
+  * ***PupillometryR***: Functions to pre-process and analyze simple 
+    pupil experiments. Source on github: <https://github.com/samhforbes/PupillometryR>. 
+    last update in Jan. 2019.
+  * ***pupilParse***: Helper functions for processing pupillometry data:
+    "the present package is currently of alpha quality - use at your own
+    risk." Source on github: <https://github.com/thohag/pupilParse>.
+  * ***pupilPlot***: Uses shiny to plot pupil data. Source on github at:
+    <https://github.com/thohag/pupilPlot>.
+  * ***readSMI***: Function to read SMI eye-tracker files into R
+    data.table. Must first manually "convert your iViewX data files (idf)
+    to plain text with the IDF Converter before using this package." Source
+    on github at <https://github.com/thohag/readSMI>.
+  * ***saccades***: Functions for fixation/saccade detection. On CRAN
+    <https://cran.r-project.org/web/packages/saccades/>. Source on github
+    <https://github.com/tmalsburg/saccades>.
+  * ***ScaSim***: Tools for analyzing scanpaths
+    <https://github.com/tmalsburg/scanpath>
+   * ***tnt_pupilometry***, Analysis script and some utility functions for
     pupilometry. On github at:
     <https://github.com/mike-lawrence/tnt_pupilometry>.  Last update in
     August 2017.
