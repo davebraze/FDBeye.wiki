@@ -393,6 +393,7 @@ to make edits.
     <http://seis.bris.ac.uk/~psidg/ScanMatch/>. Described in *Behav Res*
     <http://seis.bris.ac.uk/~psidg/ScanMatch/CMTG2010.pdf>. Scan path
     analysis. Matlab toolbox. Last update 2009.
+  * ***SMACwithHMM***: Scanpath Modeling and Classification with Hidden Markov Model <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5809577/>. HMMs encapsulate the dynamic and individualistic dimensions of gaze behavior, allowing classifiers to capture systematic patterns diagnostic of a given class of observers and/or stimuli. Available at <http://antoinecoutrot.magix.net/public/code.html>.  Last update in November 2018. 
   * ***srt_paradigm***: Code for the Saccadic Reaction Time paradigm.  See
     write up in <http://doi.org/10.1371/journal.pone.0136548>.  Available
     on github at <https://github.com/mvdoc/srt_paradigm>.  Last update in
