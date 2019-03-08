@@ -162,6 +162,8 @@ to make edits.
   * ***saccades***: Functions for fixation/saccade detection. On CRAN
     <https://cran.r-project.org/web/packages/saccades/>. Source on github
     <https://github.com/tmalsburg/saccades>.
+  * ***scanpatterns***: Tools for comparing scanpaths.
+<https://github.com/fidadoma/scanpatterns/>. Last update in 2018
   * ***ScaSim***: Tools for analyzing scanpaths
     <https://github.com/tmalsburg/scanpath>
    * ***tnt_pupilometry***, Analysis script and some utility functions for
