@@ -166,7 +166,10 @@ to make edits.
 <https://github.com/fidadoma/scanpatterns/>. Last update in 2018
   * ***ScaSim***: Tools for analyzing scanpaths
     <https://github.com/tmalsburg/scanpath>
-   * ***tnt_pupilometry***, Analysis script and some utility functions for
+  * ***SRSA***: R Package for Successor Representation Scanpath Analysis. 
+    Available on github at <https://github.com/Kucharssim/SRSA>. Last updated in 
+    Jan., 2018.
+  * ***tnt_pupilometry***, Analysis script and some utility functions for
     pupilometry. On github at:
     <https://github.com/mike-lawrence/tnt_pupilometry>.  Last update in
     August 2017.
