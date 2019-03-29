@@ -297,6 +297,8 @@ to make edits.
     Available on github at <https://github.com/MikhailStartsev/sp_tool>.
   * ***tobii_glasses2_utils***: on github <https://github.com/pearsonlab/tobii_glasses2_utils>. 
     Utilities to record and process Tobii Glasses 2 eye-tracking data. Last update in April 2016.
+  * ***U'n'Eye***: Deep neural network for the detection of saccades and other eye movements. On 
+    github at <https://github.com/dieloz/uneye>. Last update in Oct., 2018. 
 
 ## *Matlab* toolkits ##
 
