@@ -48,6 +48,8 @@ to make edits.
     <https://sites.google.com/site/azhegallo/>, and written up in the
     journal _Perception_ here:
     <http://pec.sagepub.com/content/early/2015/08/14/0301006615594944.full>.
+ * ***eyEdu***: A basic eye movement analysis R-package for educational purposes.  
+    <https://github.com/SebastianKorinth/eyEdu>.
   * ***eyelinker***: Tool for converting SRR *ASC files to
     data.frames. Available on github <https://github.com/dahtah/eyelinker>
     and on CRAN.
