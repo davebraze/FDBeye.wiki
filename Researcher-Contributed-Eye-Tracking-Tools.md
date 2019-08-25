@@ -157,6 +157,13 @@ to make edits.
     risk." Source on github: <https://github.com/thohag/pupilParse>.
   * ***pupilPlot***: Uses shiny to plot pupil data. Source on github at:
     <https://github.com/thohag/pupilPlot>.
+  * ***PupilPre***: Provides functions for preparing pupil size
+    data for statistical analysis and plotting in R (including detailed vignettes).  
+    Designed for handling data from SRR Eyelink trackers using Sample 
+    Reports created in SRR Data Viewer. Available on CRAN:
+    <https://cran.r-project.org/web/packages/PupilPre/index.html>.
+    This package is maintained and developed by the creators of 
+    [VWPre](https://cran.r-project.org/web/packages/VWPre/index.html).
   * ***readSMI***: Function to read SMI eye-tracker files into R
     data.table. Must first manually "convert your iViewX data files (idf)
     to plain text with the IDF Converter before using this package." Source
@@ -179,13 +186,15 @@ to make edits.
     Github at <https://github.com/jacolien/vwp>. From some of the same
     people as VWPre, maybe a precursor. Last updated in June, 2015.
   * ***VWPre***: Provides functions for preparing visual world eye-tracking
-    data for statistical analysis and plotting in R.  Designed for handling
-    data from SRR Eyelink trackers using Sample Reports created in SRR Data
-    Viewer. Described in conference paper at
+    data for statistical analysis and plotting in R (including detailed vignettes).  
+    Designed for handling data from SRR Eyelink trackers using Sample 
+    Reports created in SRR Data Viewer. Described in conference paper at
     <https://link.springer.com/chapter/10.1007/978-3-319-59424-8_25>.
     Available on CRAN:
     <https://cran.r-project.org/web/packages/VWPre/index.html>, and also on
     github <https://github.com/cran/VWPre>.
+    This package is maintained and developed by the creators of 
+    [PupilPre](https://cran.r-project.org/web/packages/PupilPre/index.html).
 
 ## *Python* packages ##
 
