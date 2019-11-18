@@ -26,6 +26,11 @@ to make edits.
     <https://github.com/MichaelSeedorff/bdots>, and CRAN at
     <https://cran.rstudio.org/web/packages/bdots/index.html>. Last update
     in October 2015.
+  * ***coregistration_EEG_ET***: concurrent assessment of eye-tracking (ET) and 
+    electroencephalography (EEG). The project provides scripts that allow to synchronize
+    EEG and ET data by the lab streaming layer (LSL) toolset via Python, when stimuli are
+    presented with Presentation software. Available here:
+    <https://github.com/nicobast/project_coregistration_EEG_ET>.
   * ***EDF2R***: Minimal tool for reading SRR *edf files directly into R
     via RCpp.  Available on github at:
     <https://github.com/hedderik/EDF2R/tree/master/R>.  Last update in
