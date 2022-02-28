@@ -131,7 +131,7 @@ to make edits.
     scanpathPlot(). Available on github at
     <https://github.com/garyfeng/pdata>.
   * ***popEye***: A tool to analyze eye-tracking data from reading experiments. 
-    Supports analysis of data from different experimental paradigms (sentence reading, 
+    Supports post-processing and analysis of data from different experimental paradigms (sentence reading, 
     boundary paradigm, fast priming paradigm, text reading). Supports only 
     SR research Eyelink devices. Available at <https://github.com/sascha2schroeder/popEye>. 
     Last updated Sept. 2020. 
