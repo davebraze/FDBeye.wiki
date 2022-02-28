@@ -130,6 +130,11 @@ to make edits.
     visualization of gaze data. See heatmapanalysis() and
     scanpathPlot(). Available on github at
     <https://github.com/garyfeng/pdata>.
+  * ***popEye***: A tool to analyze eye-tracking data from reading experiments. 
+    Supports analysis of data from different experimental paradigms (sentence reading, 
+    boundary paradigm, fast priming paradigm, text reading). Supports only 
+    SR research Eyelink devices. Available at <https://github.com/sascha2schroeder/popEye>. 
+    Last updated Sept. 2020. 
   * ***pR***: "functions for preprocessing pupillary response data: blink
     detection, downsampling, filtering & smoothing, and some analysis
     code. Uses data.table syntax extensively, for speed. On Github at
