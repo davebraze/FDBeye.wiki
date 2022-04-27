@@ -12,8 +12,8 @@ appropriate citation. I know I would.
 The list is incomplete, no doubt. If you know of something that seems like
 it ought to be included, feel free to add it; this is a wiki, after all. What's more, I am not working in this space much any longer, so may not be aware of recent developments.
 
-`**YOU**` can also make any updates
-or corrections to existing entries that seem appropriate.  You'll need a
+***YOU*** can make any updates
+or corrections to existing entries that seem appropriate.  Don't be shy. You will need a
 free
 [github account](https://help.github.com/articles/signing-up-for-a-new-github-account/)
 to make edits.
