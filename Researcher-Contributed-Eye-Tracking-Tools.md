@@ -301,6 +301,10 @@ to make edits.
     <https://github.com/esdalmaijer/PyGazeAnalyser>. Parses SRR ASC files
     and SensoMotoric IDF ASCII files. Plots heatmaps, scanpaths, fixation
     locations. Last update in June, 2017.
+  * ***PyTrack***: a toolkit to analyse and visualize eye tracking data.
+    https://github.com/titoghose/PyTrack. 
+    Provides functionality for visualizations and statistical analysis.
+    Last update in September, 2021. 
   * ***Microsaccade-Toolbox-in-Python***: on github
     <https://github.com/dmardanbeigi/Microsaccade-Toolbox-in-Python>. A
     python implementation for extracting microsaccades in python based on
