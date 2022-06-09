@@ -271,6 +271,10 @@ to make edits.
     unified API for a wide range of eyetrackers, running on a separate core
     and optionally streaming data to HDF5 files. Supports other hardware as
     well and synchronises timestamps.
+  * ***Microsaccade-Toolbox-in-Python***: on github
+    <https://github.com/dmardanbeigi/Microsaccade-Toolbox-in-Python>. A
+    python implementation for extracting microsaccades in python based on
+    the algorithm proposed by Engbert et al. (2006). Last update in 2018.
   * ***NivLink***: Pre-process data from SRR eyelink systems. Some functions for pupillometry. 
     Last update in Sept. 2018. Available on github at <https://github.com/nivlab/NivLink>. 
   * ***ocupy***: on github <https://github.com/nwilming/ocupy>. "tools for analyzing 
@@ -305,10 +309,6 @@ to make edits.
     https://github.com/titoghose/PyTrack. 
     Provides functionality for visualizations and statistical analysis.
     Last update in September, 2021. 
-  * ***Microsaccade-Toolbox-in-Python***: on github
-    <https://github.com/dmardanbeigi/Microsaccade-Toolbox-in-Python>. A
-    python implementation for extracting microsaccades in python based on
-    the algorithm proposed by Engbert et al. (2006). Last update in 2018.
   * ***readTobiiGlasses***: Visualization and analysis functions for Tobii
     mobile ET.  Available on Github at
     <https://github.com/ivan866/readTobiiGlasses>. Last update in
