@@ -305,6 +305,10 @@ to make edits.
     <https://github.com/esdalmaijer/PyGazeAnalyser>. Parses SRR ASC files
     and SensoMotoric IDF ASCII files. Plots heatmaps, scanpaths, fixation
     locations. Last update in June, 2017.
+  * ***Pypillometry***: a set of tools for processing and analysis of 
+    pupillometry data, with several tutorials on the associated site. 
+    On Github via the homepage at https://ihrke.github.io/pypillometry/html/index.html
+    with an associated paper in JOSS at https://joss.theoj.org/papers/10.21105/joss.02348
   * ***PyTrack***: a toolkit to analyse and visualize eye tracking data.
     https://github.com/titoghose/PyTrack. 
     Provides functionality for visualizations and statistical analysis.
