@@ -335,6 +335,7 @@ to make edits.
     Utilities to record and process Tobii Glasses 2 eye-tracking data. Last update in April 2016.
   * ***U'n'Eye***: Deep neural network for the detection of saccades and other eye movements. On 
     github at <https://github.com/berenslab/uneye. Last update in March, 2019. 
+  * ***pymovements***: Package for processing eye movement data. It provides a simple interface to download publicly available datasets, preprocess gaze data, detect oculomotoric events and render plots to visually analyze your results. On github at <https://github.com/aeye-lab/pymovements>.
 
 ## *Matlab* toolkits ##
 
