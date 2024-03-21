@@ -336,6 +336,8 @@ to make edits.
   * ***U'n'Eye***: Deep neural network for the detection of saccades and other eye movements. On 
     github at <https://github.com/berenslab/uneye. Last update in March, 2019. 
   * ***pymovements***: Package for processing eye movement data. It provides a simple interface to download publicly available datasets, preprocess gaze data, detect oculomotoric events and render plots to visually analyze your results. On github at <https://github.com/aeye-lab/pymovements>.
+  * **MNE-Python**: Well maintained package for analyzing neurophysiological signals (Primarily MEG and EEG). Support for Eyetracking data has recently been added, including preprocessing, visualization, and pupillometry functions. Simultaneously collected M/EEG and eye-tracking data can be co-registered and analyzed together.
+
 
 ## *Matlab* toolkits ##
 
