@@ -64,6 +64,7 @@ to make edits.
        systems. Only works with EyeLink 1000 and 64-bit linux
        machines. Available on github
        <https://github.com/dalejbarr/eyeread>.
+  * ***eyetools***: A set of tools for eye data processing, analysis and visualisation in R. Handles basic data processing, extraction of fixations and saccades, a variety of analysis steps, and data visualisation. <https://cran.r-project.org/web/packages/eyetools/index.html>
   * ***eyetracking***: Compute pixel-to-pixel and eye-to-screen
     distances. On CRAN. Last update October, 2012.
     <https://cran.r-project.org/web/packages/eyetracking/>.
